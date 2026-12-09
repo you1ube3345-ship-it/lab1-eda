@@ -18,3 +18,7 @@ Repozytorium zawiera przygotowane środowisko pracy oraz notatnik `eda.ipynb` z 
 
 # Laboratorium 3 — Psy i koty (CNN i VGG16)
 - `cnn_cats_dogs.ipynb` — przygotowanie zbiorów obrazów, budowa i trening własnej sieci CNN, analiza krzywych uczenia, transfer learning z `VGG16`, macierz pomyłek oraz zapis modelu i predykcja na nowym zdjęciu.
+
+# Laboratorium 4 — Uczenie nienadzorowane i wdrożenie modelu
+- `unsupervised_app.ipynb` — grupowanie danych algorytmem `k-means`, dobór liczby klastrów współczynnikiem sylwetki, redukcja wymiarowości `PCA` i wizualizacja 2D, zapis i wczytanie `Pipeline` (`joblib`), podsumowanie eksperymentów oraz plan prezentacji projektu.
+- `app.py` — prosta aplikacja w `Streamlit` wykorzystująca zapisany pipeline do wykonywania predykcji.
