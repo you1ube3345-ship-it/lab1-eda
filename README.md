@@ -13,8 +13,8 @@ Repozytorium zawiera przygotowane środowisko pracy oraz notatnik `eda.ipynb` z 
 - `data/maksym_math_cleaned.csv` — plik danych wykorzystany w analizie.
 - `.gitignore` — wykluczenie plików tymczasowych oraz środowiska wirtualnego.
 
-## Laboratorium 2 — Modele klasyczne i pipeline
+# Laboratorium 2 — Modele klasyczne i pipeline
 - `pipeline_models.ipynb` — budowa potoku przetwarzania danych (`ColumnTransformer`, `Pipeline`, `SimpleImputer`, `StandardScaler`, `OneHotEncoder`), utworzenie zmiennej docelowej oraz porównanie baseline, regresji logistycznej, k-NN i drzewa decyzyjnego w walidacji krzyżowej z analizą metryk i ich rozrzutu.
 
-## Laboratorium 3 — Psy i koty (CNN i VGG16)
+# Laboratorium 3 — Psy i koty (CNN i VGG16)
 - `cnn_cats_dogs.ipynb` — przygotowanie zbiorów obrazów, budowa i trening własnej sieci CNN, analiza krzywych uczenia, transfer learning z `VGG16`, macierz pomyłek oraz zapis modelu i predykcja na nowym zdjęciu.
